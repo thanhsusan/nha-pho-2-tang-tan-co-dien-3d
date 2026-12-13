@@ -6,7 +6,7 @@
     "name": "Nhà Phố 2 Tầng Tân Cổ Điển 3D"
   },
   "site": {
-    "width_mm": 7500,
+    "width_mm": 7800,
     "depth_mm": 19000,
     "north_angle_deg": 0
   },
@@ -18,9 +18,9 @@
       "ceiling_height_mm": 3600,
       "rooms": [
         { "id": "west_alley", "name": "Đường Vào Khu Nhà Trọ", "zone": "exterior", "x_mm": -1200, "y_mm": -4000, "width_mm": 1200, "depth_mm": 19000 },
-        { "id": "front_yard", "name": "Sân Trước", "zone": "exterior", "x_mm": 0, "y_mm": -4000, "width_mm": 6300, "depth_mm": 4000 },
-        { "id": "east_porch", "name": "Sảnh Bậc Tam Cấp Đông", "zone": "porch", "x_mm": 5000, "y_mm": 0, "width_mm": 1300, "depth_mm": 4350 },
-        { "id": "living_room", "name": "Phòng Khách", "zone": "living", "x_mm": 0, "y_mm": 0, "width_mm": 5000, "depth_mm": 4350 },
+        { "id": "front_yard", "name": "Sân Trước", "zone": "exterior", "x_mm": 0, "y_mm": -4000, "width_mm": 6560, "depth_mm": 4000 },
+        { "id": "east_porch", "name": "Sảnh Bậc Tam Cấp Đông", "zone": "porch", "x_mm": 4150, "y_mm": 0, "width_mm": 1410, "depth_mm": 4350 },
+        { "id": "living_room", "name": "Phòng Khách", "zone": "living", "x_mm": 0, "y_mm": 0, "width_mm": 4150, "depth_mm": 4350 },
         { "id": "bedroom_1", "name": "Phòng Ngủ Trệt", "zone": "bedroom", "x_mm": 0, "y_mm": 4350, "width_mm": 2700, "depth_mm": 5100 },
         { "id": "stair_hall_l1", "name": "Sảnh & Cầu Thang", "zone": "circulation", "x_mm": 2700, "y_mm": 4350, "width_mm": 2300, "depth_mm": 2700 },
         { "id": "wc_ground", "name": "WC Trệt", "zone": "bathroom", "x_mm": 3700, "y_mm": 7050, "width_mm": 1300, "depth_mm": 3640 },
@@ -30,7 +30,8 @@
       "walls": [
         { "id": "w_l1_north", "x1_mm": 0, "y1_mm": 0, "x2_mm": 5000, "y2_mm": 0, "thickness_mm": 200 },
         { "id": "w_l1_west", "x1_mm": 0, "y1_mm": 0, "x2_mm": 0, "y2_mm": 15000, "thickness_mm": 150 },
-        { "id": "w_l1_east", "x1_mm": 5000, "y1_mm": 0, "x2_mm": 5000, "y2_mm": 15000, "thickness_mm": 150 },
+        { "id": "w_l1_east_recessed", "x1_mm": 4150, "y1_mm": 0, "x2_mm": 4150, "y2_mm": 4350, "thickness_mm": 150 },
+        { "id": "w_l1_east", "x1_mm": 5000, "y1_mm": 4350, "x2_mm": 5000, "y2_mm": 15000, "thickness_mm": 150 },
         { "id": "w_l1_south_kitchen", "x1_mm": 0, "y1_mm": 13500, "x2_mm": 5000, "y2_mm": 13500, "thickness_mm": 120 },
         { "id": "w_l1_south_laundry", "x1_mm": 0, "y1_mm": 15000, "x2_mm": 5000, "y2_mm": 15000, "thickness_mm": 150 },
         { "id": "w_l1_t2_br1", "x1_mm": 0, "y1_mm": 4350, "x2_mm": 2700, "y2_mm": 4350, "thickness_mm": 120 },
@@ -42,9 +43,11 @@
         { "id": "w_l1_wc_south", "x1_mm": 3700, "y1_mm": 10690, "x2_mm": 5000, "y2_mm": 10690, "thickness_mm": 120 }
       ],
       "openings": [
-        { "id": "win_living_n1", "kind": "window", "wall_id": "w_l1_north", "offset_mm": 1100, "width_mm": 1200, "height_mm": 1800, "sill_mm": 700, "is_wc": false },
-        { "id": "win_living_n2", "kind": "window", "wall_id": "w_l1_north", "offset_mm": 2600, "width_mm": 1200, "height_mm": 1800, "sill_mm": 700, "is_wc": false },
-        { "id": "d_main_east", "kind": "door", "wall_id": "w_l1_east", "offset_mm": 1650, "width_mm": 1400, "height_mm": 2400, "sill_mm": 0, "is_wc": false },
+        { "id": "win_living_n1", "kind": "window", "wall_id": "w_l1_north", "offset_mm": 750, "width_mm": 1200, "height_mm": 1800, "sill_mm": 700, "is_wc": false },
+        { "id": "win_living_n2", "kind": "window", "wall_id": "w_l1_north", "offset_mm": 2200, "width_mm": 1200, "height_mm": 1800, "sill_mm": 700, "is_wc": false },
+        { "id": "win_main_side_n", "kind": "window", "wall_id": "w_l1_east_recessed", "offset_mm": 850, "width_mm": 500, "height_mm": 1800, "sill_mm": 600, "is_wc": false },
+        { "id": "d_main_east", "kind": "door", "wall_id": "w_l1_east_recessed", "offset_mm": 1475, "width_mm": 1400, "height_mm": 2400, "sill_mm": 0, "is_wc": false },
+        { "id": "win_main_side_s", "kind": "window", "wall_id": "w_l1_east_recessed", "offset_mm": 3000, "width_mm": 500, "height_mm": 1800, "sill_mm": 600, "is_wc": false },
         { "id": "d_br1_east", "kind": "door", "wall_id": "w_l1_br1_east", "offset_mm": 3100, "width_mm": 900, "height_mm": 2200, "sill_mm": 0, "is_wc": false },
         { "id": "d_wc_l1", "kind": "door", "wall_id": "w_l1_wc_west", "offset_mm": 1450, "width_mm": 750, "height_mm": 2100, "sill_mm": 0, "is_wc": true },
         { "id": "d_wc_l1_shower", "kind": "door", "wall_id": "w_l1_wc_mid", "offset_mm": 200, "width_mm": 700, "height_mm": 2100, "sill_mm": 0, "is_wc": true },
@@ -52,10 +55,10 @@
         { "id": "d_kitchen_rear", "kind": "door", "wall_id": "w_l1_south_kitchen", "offset_mm": 3250, "width_mm": 900, "height_mm": 2200, "sill_mm": 0, "is_wc": false }
       ],
       "fixtures": [
-        { "id": "chandelier_living", "type": "crystal_chandelier", "room_id": "living_room", "x_mm": 2500, "y_mm": 2150, "z_mm": 2950, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "neoclassical_chandelier", "interactive": true },
-        { "id": "sconce_living_w", "type": "wall_sconce", "room_id": "living_room", "x_mm": 820, "y_mm": 4220, "z_mm": 2050, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "brass_wall_sconce", "interactive": true },
-        { "id": "sconce_living_e", "type": "wall_sconce", "room_id": "living_room", "x_mm": 3350, "y_mm": 4220, "z_mm": 2050, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "brass_wall_sconce", "interactive": true },
-        { "id": "porch_lantern_east", "type": "porch_lantern", "room_id": "east_porch", "x_mm": 5120, "y_mm": 1400, "z_mm": 2500, "rotation_deg": -90, "source": "procedural_code", "asset_ref": "classic_lantern", "interactive": true },
+        { "id": "chandelier_living", "type": "crystal_chandelier", "room_id": "living_room", "x_mm": 2075, "y_mm": 2175, "z_mm": 2950, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "neoclassical_chandelier", "interactive": true },
+        { "id": "sconce_living_w", "type": "wall_sconce", "room_id": "living_room", "x_mm": 650, "y_mm": 4220, "z_mm": 2050, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "brass_wall_sconce", "interactive": true },
+        { "id": "sconce_living_e", "type": "wall_sconce", "room_id": "living_room", "x_mm": 2620, "y_mm": 4220, "z_mm": 2050, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "brass_wall_sconce", "interactive": true },
+        { "id": "porch_lantern_east", "type": "porch_lantern", "room_id": "east_porch", "x_mm": 4280, "y_mm": 1380, "z_mm": 2500, "rotation_deg": -90, "source": "procedural_code", "asset_ref": "classic_lantern", "interactive": true },
         { "id": "lamp_br1_bed", "type": "table_lamp", "room_id": "bedroom_1", "x_mm": 380, "y_mm": 4650, "z_mm": 550, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "neoclassical_lamp", "interactive": true },
         { "id": "pendant_dining", "type": "dining_pendant", "room_id": "kitchen_dining", "x_mm": 2050, "y_mm": 10950, "z_mm": 3100, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "crystal_linear_pendant", "interactive": true },
         { "id": "cabinet_vitrine_light", "type": "vitrine_led", "room_id": "kitchen_dining", "x_mm": 4650, "y_mm": 11850, "z_mm": 1800, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "vitrine_cabinet", "interactive": true },
@@ -72,10 +75,10 @@
         { "id": "worship_room", "name": "Phòng Thờ (Trước)", "zone": "worship", "x_mm": -1100, "y_mm": 0, "width_mm": 3600, "depth_mm": 4350 },
         { "id": "upper_lounge", "name": "Sảnh Đệm & Góc Trà", "zone": "living", "x_mm": 2500, "y_mm": 0, "width_mm": 2500, "depth_mm": 4350 },
         { "id": "master_bedroom", "name": "Phòng Ngủ Master (Giữa)", "zone": "bedroom", "x_mm": -1100, "y_mm": 4350, "width_mm": 3700, "depth_mm": 3400 },
-        { "id": "wc_mid_l2", "name": "WC Chung Lầu", "zone": "bathroom", "x_mm": -1100, "y_mm": 7750, "width_mm": 2700, "depth_mm": 1700 },
+        { "id": "wc_mid_l2", "name": "WC Master (Trong Phòng)", "zone": "bathroom", "x_mm": -1100, "y_mm": 7750, "width_mm": 2700, "depth_mm": 1700 },
         { "id": "stair_hall_l2", "name": "Sảnh & Cầu Thang Lầu", "zone": "circulation", "x_mm": 2600, "y_mm": 4350, "width_mm": 2400, "depth_mm": 5100 },
-        { "id": "bedroom_3", "name": "Phòng Ngủ Sau", "zone": "bedroom", "x_mm": -1100, "y_mm": 9450, "width_mm": 4350, "depth_mm": 4050 },
-        { "id": "wc_rear_l2", "name": "WC Sau Lầu", "zone": "bathroom", "x_mm": 3250, "y_mm": 9450, "width_mm": 1750, "depth_mm": 4050 },
+        { "id": "bedroom_3", "name": "Phòng Ngủ Sau", "zone": "bedroom", "x_mm": -1100, "y_mm": 9450, "width_mm": 4650, "depth_mm": 4050 },
+        { "id": "wc_rear_l2", "name": "WC Sau Lầu", "zone": "bathroom", "x_mm": 3550, "y_mm": 9450, "width_mm": 1450, "depth_mm": 4050 },
         { "id": "rear_balcony", "name": "Ban Công Sau", "zone": "balcony", "x_mm": -1100, "y_mm": 13500, "width_mm": 2100, "depth_mm": 1400 }
       ],
       "walls": [
@@ -86,30 +89,31 @@
         { "id": "w_l2_t2", "x1_mm": -1100, "y1_mm": 4350, "x2_mm": 3750, "y2_mm": 4350, "thickness_mm": 120 },
         { "id": "w_l2_worship_div_n", "x1_mm": 2500, "y1_mm": 0, "x2_mm": 2500, "y2_mm": 1050, "thickness_mm": 120 },
         { "id": "w_l2_worship_div_s", "x1_mm": 2500, "y1_mm": 3250, "x2_mm": 2500, "y2_mm": 4350, "thickness_mm": 120 },
-        { "id": "w_l2_master_e", "x1_mm": 2600, "y1_mm": 4350, "x2_mm": 2600, "y2_mm": 7750, "thickness_mm": 120 },
-        { "id": "w_l2_wc_mid_n", "x1_mm": -1100, "y1_mm": 7750, "x2_mm": 2600, "y2_mm": 7750, "thickness_mm": 120 },
+        { "id": "w_l2_master_e", "x1_mm": 2600, "y1_mm": 4350, "x2_mm": 2600, "y2_mm": 9450, "thickness_mm": 120 },
+        { "id": "w_l2_wc_mid_n", "x1_mm": -1100, "y1_mm": 7750, "x2_mm": 1600, "y2_mm": 7750, "thickness_mm": 120 },
         { "id": "w_l2_wc_mid_e", "x1_mm": 1600, "y1_mm": 7750, "x2_mm": 1600, "y2_mm": 9450, "thickness_mm": 120 },
         { "id": "w_l2_t3", "x1_mm": -1100, "y1_mm": 9450, "x2_mm": 5000, "y2_mm": 9450, "thickness_mm": 120 },
-        { "id": "w_l2_wc_rear_w", "x1_mm": 3250, "y1_mm": 9450, "x2_mm": 3250, "y2_mm": 13500, "thickness_mm": 120 },
-        { "id": "w_l2_wc_rear_s", "x1_mm": 3250, "y1_mm": 11650, "x2_mm": 5000, "y2_mm": 11650, "thickness_mm": 100 }
+        { "id": "w_l2_wc_rear_w", "x1_mm": 3550, "y1_mm": 9450, "x2_mm": 3550, "y2_mm": 13500, "thickness_mm": 120 },
+        { "id": "w_l2_wc_rear_s", "x1_mm": 3550, "y1_mm": 11650, "x2_mm": 5000, "y2_mm": 11650, "thickness_mm": 100 }
       ],
       "openings": [
         { "id": "win_worship_front", "kind": "window", "wall_id": "w_l2_north", "offset_mm": 1250, "width_mm": 1300, "height_mm": 1900, "sill_mm": 550, "is_wc": false },
         { "id": "d_balcony_front", "kind": "door", "wall_id": "w_l2_north", "offset_mm": 3680, "width_mm": 1450, "height_mm": 2400, "sill_mm": 0, "is_wc": false },
         { "id": "win_lounge_east", "kind": "window", "wall_id": "w_l2_east", "offset_mm": 1400, "width_mm": 1200, "height_mm": 1700, "sill_mm": 650, "is_wc": false },
+        { "id": "d_worship_hall", "kind": "door", "wall_id": "w_l2_t2", "offset_mm": 3825, "width_mm": 900, "height_mm": 2200, "sill_mm": 0, "is_wc": false },
         { "id": "win_master_west", "kind": "window", "wall_id": "w_l2_west", "offset_mm": 6650, "width_mm": 950, "height_mm": 1500, "sill_mm": 750, "is_wc": false },
-        { "id": "d_master_br", "kind": "door", "wall_id": "w_l2_master_e", "offset_mm": 250, "width_mm": 900, "height_mm": 2200, "sill_mm": 0, "is_wc": false },
+        { "id": "d_master_br", "kind": "door", "wall_id": "w_l2_master_e", "offset_mm": 300, "width_mm": 850, "height_mm": 2200, "sill_mm": 0, "is_wc": false },
         { "id": "win_wc_mid_west", "kind": "window", "wall_id": "w_l2_west", "offset_mm": 8250, "width_mm": 650, "height_mm": 700, "sill_mm": 1500, "is_wc": true },
-        { "id": "d_wc_mid_l2", "kind": "door", "wall_id": "w_l2_wc_mid_e", "offset_mm": 450, "width_mm": 750, "height_mm": 2100, "sill_mm": 0, "is_wc": true },
-        { "id": "d_br3", "kind": "door", "wall_id": "w_l2_t3", "offset_mm": 3250, "width_mm": 900, "height_mm": 2200, "sill_mm": 0, "is_wc": false },
+        { "id": "d_wc_mid_l2", "kind": "door", "wall_id": "w_l2_wc_mid_e", "offset_mm": 300, "width_mm": 750, "height_mm": 2100, "sill_mm": 0, "is_wc": true },
+        { "id": "d_br3", "kind": "door", "wall_id": "w_l2_t3", "offset_mm": 3740, "width_mm": 850, "height_mm": 2200, "sill_mm": 0, "is_wc": false },
         { "id": "d_wc_rear_l2", "kind": "door", "wall_id": "w_l2_wc_rear_w", "offset_mm": 1000, "width_mm": 750, "height_mm": 2100, "sill_mm": 0, "is_wc": true },
-        { "id": "d_wc_rear_shower", "kind": "door", "wall_id": "w_l2_wc_rear_s", "offset_mm": 550, "width_mm": 700, "height_mm": 2100, "sill_mm": 0, "is_wc": true },
+        { "id": "d_wc_rear_shower", "kind": "door", "wall_id": "w_l2_wc_rear_s", "offset_mm": 350, "width_mm": 700, "height_mm": 2100, "sill_mm": 0, "is_wc": true },
         { "id": "d_balcony_rear", "kind": "door", "wall_id": "w_l2_south", "offset_mm": 350, "width_mm": 850, "height_mm": 2200, "sill_mm": 0, "is_wc": false },
         { "id": "win_br3_rear", "kind": "window", "wall_id": "w_l2_south", "offset_mm": 2200, "width_mm": 950, "height_mm": 1500, "sill_mm": 700, "is_wc": false }
       ],
       "fixtures": [
-        { "id": "chandelier_worship", "type": "bronze_chandelier", "room_id": "worship_room", "x_mm": 700, "y_mm": 2150, "z_mm": 2920, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "bronze_worship_lamp", "interactive": true },
-        { "id": "altar_lamps", "type": "altar_pair_lamp", "room_id": "worship_room", "x_mm": 700, "y_mm": 3900, "z_mm": 1350, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "altar_lamp_pair", "interactive": true },
+        { "id": "chandelier_worship", "type": "bronze_chandelier", "room_id": "worship_room", "x_mm": 850, "y_mm": 2180, "z_mm": 2920, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "bronze_worship_lamp", "interactive": true },
+        { "id": "altar_lamps", "type": "altar_pair_lamp", "room_id": "worship_room", "x_mm": -520, "y_mm": 2180, "z_mm": 1350, "rotation_deg": 90, "source": "procedural_code", "asset_ref": "altar_lamp_pair", "interactive": true },
         { "id": "chandelier_lounge", "type": "crystal_chandelier", "room_id": "upper_lounge", "x_mm": 3750, "y_mm": 2150, "z_mm": 2950, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "neoclassical_chandelier", "interactive": true },
         { "id": "chandelier_master", "type": "crystal_chandelier", "room_id": "master_bedroom", "x_mm": 750, "y_mm": 6050, "z_mm": 2950, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "neoclassical_chandelier", "interactive": true },
         { "id": "lamp_master_n", "type": "table_lamp", "room_id": "master_bedroom", "x_mm": -720, "y_mm": 4700, "z_mm": 550, "rotation_deg": -90, "source": "procedural_code", "asset_ref": "neoclassical_lamp", "interactive": true },
@@ -129,10 +133,10 @@
   "camera_views": [
     { "id": "overview_cutaway", "label": "Tổng thể Cutaway", "position_mm": [-18500, 19800, -14500], "target_mm": [2100, 3800, 5600] },
     { "id": "facade_hero", "label": "Mặt tiền Tân cổ điển", "position_mm": [-12800, 5800, -15800], "target_mm": [2000, 3300, 1400] },
-    { "id": "living_neoclassical", "label": "Phòng Khách (Trệt)", "position_mm": [4720, 1740, 3850], "target_mm": [1550, 1820, 1820] },
+    { "id": "living_neoclassical", "label": "Phòng Khách (Trệt)", "position_mm": [3920, 1720, 3780], "target_mm": [1450, 1650, 1780] },
     { "id": "kitchen_dining_view", "label": "Bếp & Tủ Ly Chén", "position_mm": [2850, 2120, 9650], "target_mm": [2050, 1380, 12250] },
-    { "id": "worship_hall_l2", "label": "Phòng Thờ (Trước)", "position_mm": [3200, 5850, 1150], "target_mm": [600, 5480, 3900] },
-    { "id": "master_bedroom_l2", "label": "Phòng Ngủ Master (Giữa)", "position_mm": [2320, 5750, 4850], "target_mm": [-400, 5200, 6600] }
+    { "id": "worship_hall_l2", "label": "Phòng Thờ (Trước)", "position_mm": [3350, 5880, 1950], "target_mm": [-620, 5480, 2180] },
+    { "id": "master_bedroom_l2", "label": "Phòng Ngủ Master (Giữa)", "position_mm": [2380, 6100, 4850], "target_mm": [-200, 5150, 7350] }
   ],
   "rules": {
     "min_corridor_mm": 900,
