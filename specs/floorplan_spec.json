@@ -71,7 +71,7 @@
       "elevation_mm": 4160,
       "ceiling_height_mm": 3400,
       "rooms": [
-        { "id": "front_balcony", "name": "Ban Công Trước", "zone": "balcony", "x_mm": -50, "y_mm": -1150, "width_mm": 4250, "depth_mm": 1150 },
+        { "id": "front_balcony", "name": "Sân Thượng Trước", "zone": "balcony", "x_mm": 0, "y_mm": -4000, "width_mm": 5000, "depth_mm": 4000 },
         { "id": "worship_room", "name": "Phòng Thờ (Trước)", "zone": "worship", "x_mm": -1100, "y_mm": 0, "width_mm": 3600, "depth_mm": 4350 },
         { "id": "upper_lounge", "name": "Sảnh Đệm & Góc Trà", "zone": "living", "x_mm": 2500, "y_mm": 0, "width_mm": 2500, "depth_mm": 4350 },
         { "id": "master_bedroom", "name": "Phòng Ngủ Master (Giữa)", "zone": "bedroom", "x_mm": -1100, "y_mm": 4350, "width_mm": 3700, "depth_mm": 3400 },
@@ -120,7 +120,9 @@
         { "id": "lamp_master_s", "type": "table_lamp", "room_id": "master_bedroom", "x_mm": -720, "y_mm": 6700, "z_mm": 550, "rotation_deg": -90, "source": "procedural_code", "asset_ref": "neoclassical_lamp", "interactive": true },
         { "id": "stair_wall_sconce", "type": "wall_sconce", "room_id": "stair_hall_l2", "x_mm": 4900, "y_mm": 6800, "z_mm": 2100, "rotation_deg": 90, "source": "procedural_code", "asset_ref": "brass_wall_sconce", "interactive": true },
         { "id": "chandelier_br3", "type": "crystal_chandelier", "room_id": "bedroom_3", "x_mm": 1100, "y_mm": 11400, "z_mm": 3050, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "neoclassical_chandelier", "interactive": true },
-        { "id": "balcony_lantern_f", "type": "porch_lantern", "room_id": "front_balcony", "x_mm": 2150, "y_mm": -100, "z_mm": 2300, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "classic_lantern", "interactive": true }
+        { "id": "balcony_lantern_f", "type": "porch_lantern", "room_id": "front_balcony", "x_mm": 2150, "y_mm": -100, "z_mm": 2300, "rotation_deg": 0, "source": "procedural_code", "asset_ref": "classic_lantern", "interactive": true },
+        { "id": "terrace_lantern_w", "type": "porch_lantern", "room_id": "front_balcony", "x_mm": 240, "y_mm": -3780, "z_mm": 2350, "rotation_deg": 180, "source": "procedural_code", "asset_ref": "classic_lantern", "interactive": true },
+        { "id": "terrace_lantern_e", "type": "porch_lantern", "room_id": "front_balcony", "x_mm": 4760, "y_mm": -3780, "z_mm": 2350, "rotation_deg": 180, "source": "procedural_code", "asset_ref": "classic_lantern", "interactive": true }
       ]
     }
   ],
@@ -132,7 +134,8 @@
   ],
   "camera_views": [
     { "id": "overview_cutaway", "label": "Tổng thể Cutaway", "position_mm": [-18500, 19800, -14500], "target_mm": [2100, 3800, 5600] },
-    { "id": "facade_hero", "label": "Mặt tiền Tân cổ điển", "position_mm": [-12800, 5800, -15800], "target_mm": [2000, 3300, 1400] },
+    { "id": "facade_hero", "label": "Mặt tiền Tân cổ điển", "position_mm": [-12600, 6400, -17600], "target_mm": [2200, 3600, -900] },
+    { "id": "terrace_front_l2", "label": "Sân Thượng Trước", "position_mm": [8200, 6800, -7600], "target_mm": [2300, 5200, -1800] },
     { "id": "living_neoclassical", "label": "Phòng Khách (Trệt)", "position_mm": [3920, 1720, 3780], "target_mm": [1450, 1650, 1780] },
     { "id": "kitchen_dining_view", "label": "Bếp & Tủ Ly Chén", "position_mm": [2850, 2120, 9650], "target_mm": [2050, 1380, 12250] },
     { "id": "worship_hall_l2", "label": "Phòng Thờ (Trước)", "position_mm": [3350, 5880, 1950], "target_mm": [-620, 5480, 2180] },
