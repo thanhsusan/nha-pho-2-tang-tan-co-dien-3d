@@ -10,6 +10,21 @@
     "depth_mm": 19000,
     "north_angle_deg": 0
   },
+  "site_context": {
+    "corridor_length_mm": 36000,
+    "sidewalk_width_mm": 4500,
+    "frontage_road_width_mm": 10500,
+    "metro_corridor_width_mm": 10500,
+    "metro_center_y_mm": -24250,
+    "viaduct_clearance_mm": 5500,
+    "viaduct_u_girder_height_mm": 2030,
+    "viaduct_total_width_mm": 10400,
+    "track_gauge_mm": 1435,
+    "train_width_mm": 2950,
+    "train_body_height_mm": 3655,
+    "train_ac_height_mm": 4080,
+    "ocs_voltage_v": 1500
+  },
   "levels": [
     {
       "level_id": "L1_ground",
@@ -138,6 +153,8 @@
     { "id": "overview_cutaway", "label": "Tổng thể Cutaway", "position_mm": [-18500, 19800, -14500], "target_mm": [2100, 3800, 5600] },
     { "id": "facade_hero", "label": "Mặt tiền Tân cổ điển", "position_mm": [-12200, 6600, -17200], "target_mm": [2400, 3500, -600] },
     { "id": "terrace_front_l2", "label": "Sân Thượng Trước", "position_mm": [9600, 7200, -7000], "target_mm": [2800, 5000, -200] },
+    { "id": "metro_street_context", "label": "Phố & Metro Suối Tiên", "position_mm": [23500, 11800, -14800], "target_mm": [1200, 4400, -13500] },
+    { "id": "terrace_metro_view", "label": "Nhìn từ Sân Thượng", "position_mm": [2800, 5850, -1950], "target_mm": [1800, 6200, -23500] },
     { "id": "living_neoclassical", "label": "Phòng Khách (Trệt)", "position_mm": [3920, 1720, 3780], "target_mm": [1450, 1650, 1780] },
     { "id": "kitchen_dining_view", "label": "Bếp & Tủ Ly Chén", "position_mm": [2850, 2120, 9650], "target_mm": [2050, 1380, 12250] },
     { "id": "worship_hall_l2", "label": "Phòng Thờ (Trước)", "position_mm": [3350, 5880, 1950], "target_mm": [-620, 5480, 2180] },
